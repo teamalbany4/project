@@ -1,46 +1,209 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Travel Blog</title>
-  <link rel="stylesheet" href="styles.css">
+  <meta name="description" content="A student travel blog featuring destination ideas, travel tips, a budget table, and a contact form.">
+  <title>UAlbany | Travel Blog</title>
+  <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
 
-  <!-- HEADER -->
-  <header class="site-header">
-    <div class="container">
-      <h1 class="logo">Travel Blog</h1>
-
-      <nav>
-        <ul class="nav-links">
-          <li><a href="#">Home</a></li>
-          <li><a href="#">Destinations</a></li>
-          <li><a href="#">About</a></li>
+  <header>
+    <div class="container top-bar">
+      <div class="logo">UAlbany Travel Journal</div>
+      <nav aria-label="Main navigation">
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#destinations">Destinations</a></li>
+          <li><a href="#budget">Budget</a></li>
+          <li><a href="#contact">Contact</a></li>
         </ul>
       </nav>
     </div>
+
+    <div class="hero container">
+      <h1>Explore the World One Journey at a Time through UAlbany</h1>
+      <p>
+        Welcome to our travel blog where we share destination ideas, travel tips,
+        and simple guides for beginner travelers.
+      </p>
+      <a href="#destinations" class="btn">View Destinations</a>
+    </div>
   </header>
 
-  <!-- HERO SECTION -->
-  <main>
-    <section class="hero">
+  <main id="main-content">
+    <section id="about" aria-labelledby="about-heading">
       <div class="container">
-        <h2>Explore the World</h2>
-        <p>Your simple guide to amazing places and experiences.</p>
-        <a href="#" class="btn">Start Exploring</a>
+        <h2 id="about-heading" class="section-title">About This Blog Page</h2>
+        <p class="intro">
+          This travel blog was created by Team Four in CINF201 to demonstrate our HTML and
+          CSS skills. The site includes a styled layout, graphics features,
+          responsive mobile design, columns, a table, and a form. 
+
+          Our team has also worked to include accessibility features like high-contrast,
+          a skip button to direct users straight to the content,
+          alt text beneath photographs,
+        </p>
+      </div>
+    </section>
+
+    <section id="destinations" aria-labelledby="destinations-heading">
+      <div class="container">
+        <h2 id="destinations-heading" class="section-title">Featured Destinations</h2>
+        <div class="card-grid">
+          <article class="card" data-destination="Arizona Mountain Escape">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=80" alt="Mountain trail overlooking a scenic valley">
+            <div class="card-content">
+              <h3>Arizona Mountain Escape</h3>
+              <p>A perfect place for hiking, relaxing, and enjoying beautiful scenic views.</p>
+            </div>
+          </article>
+
+          <article class="card" data-destination="Bermuda Beach Getaway">
+            <img src="https://images.unsplash.com/photo-1493558103817-58b2924bce98?auto=format&fit=crop&w=900&q=80" alt="Sunny beach with palm trees and ocean water">
+            <div class="card-content">
+              <h3>Bermuda Beach Getaway</h3>
+              <p>Enjoy sunny weather, soft sand, and ocean views during a peaceful vacation.</p>
+            </div>
+          </article>
+
+          <article class="card" data-destination="Singapore City Adventure">
+            <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=900&q=80" alt="Busy city street with tall buildings and lights">
+            <div class="card-content">
+              <h3>Singapore City Adventure</h3>
+              <p>Experience shopping, landmarks, dining, and nightlife in a busy city setting.</p>
+            </div>
+            
+          </article>
+        </div>
+        <p id="destination-message" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <section class="two-column-section" aria-labelledby="tips-heading">
+      <div class="container columns">
+        <div class="column-box">
+          <h2 id="tips-heading" class="section-title">Travel Tips</h2>
+          <ul>
+            <li>Pack only the essentials.</li>
+            <li>Plan a budget before booking.</li>
+            <li>Check the weather forecast early.</li>
+            <li>Keep important documents organized.</li>
+          </ul>
+        </div>
+
+        <div class="column-box" aria-labelledby="why-travel-heading">
+          <h2 id="why-travel-heading" class="section-title">Why Travel?</h2>
+          <p>
+            Traveling allows people to explore new cultures, foods, and places.
+            It can be educational, fun, and relaxing while creating lasting memories.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="budget" aria-labelledby="budget-heading">
+      <div class="container">
+        <h2 id="budget-heading" class="section-title">Sample Travel Budget</h2>
+        <table>
+          <caption>Estimated costs for three travel destination types</caption>
+          <thead>
+            <tr>
+              <th scope="col">Destination</th>
+              <th scope="col">Transportation</th>
+              <th scope="col">Hotel</th>
+              <th scope="col">Food</th>
+              <th scope="col">Total</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Mountain Escape</th>
+              <td>$150</td>
+              <td>$250</td>
+              <td>$100</td>
+              <td>$500</td>
+            </tr>
+            <tr>
+              <th scope="row">Beach Getaway</th>
+              <td>$200</td>
+              <td>$300</td>
+              <td>$120</td>
+              <td>$620</td>
+            </tr>
+            <tr>
+              <th scope="row">City Adventure</th>
+              <td>$180</td>
+              <td>$350</td>
+              <td>$140</td>
+              <td>$670</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+    
+<!-- Budget Calculator with Javascript tools -->
+
+  <div class="budget-tool">
+  <h3>Quick Trip Calculator</h3>
+
+  <label for="trip-choice">Choose a destination</label>
+  <select id="trip-choice">
+    <option value="500">Mountain Escape</option>
+    <option value="620">Beach Getaway</option>
+    <option value="670">City Adventure</option>
+  </select>
+
+  <label for="traveler-count">Number of Travelers</label>
+  <input type="number" id="traveler-count" min="1" placeholder="Enter number of travelers">
+
+  <button type="button" id="calculate-btn" class="btn">Calculate Total</button>
+
+  <p id="budget-message" aria-live="polite"></p>
+</div>
+</div>
+
+    <section id="contact" aria-labelledby="contact-heading">
+      <div class="container form-wrapper">
+        <h2 id="contact-heading" class="section-title">Contact Form</h2>
+        <form>
+          <label for="name">Full Name</label>
+          <input type="text" id="name" name="name" autocomplete="name" required>
+
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email" autocomplete="email" required>
+
+          <label for="place">Favorite Destination Type</label>
+          <select id="place" name="place">
+            <option>Arizona Mountains</option>
+            <option>Bermuda Beach</option>
+            <option>Singapore City</option>
+          </select>
+
+          <label for="place">Team Four Travel Guide</label>
+          <select id="place" name="place">
+            <option>Surprise me</option>
+            <option>Samia</option>
+            <option>Christian</option>
+            <option>Bryan</option>
+            <option>Garrett</option>
+          </select>
+
+          <label for="message">Message</label>
+          <textarea id="message" name="message" placeholder="Share your dream trip..."></textarea>
+
+          <button type="submit" class="btn">Submit</button>
+        </form>
       </div>
     </section>
   </main>
 
-  <!-- FOOTER -->
-  <footer class="site-footer">
-    <div class="container">
-      <p>© 2026 Travel Blog, teamalbany4@gmail.com</p>
-    </div>
+  <footer>
+    <p>&copy; UAlbany Travel Page | Team Four Web Development Project</p>
   </footer>
-
+  <script src="script.js"></script>
 </body>
 </html>
